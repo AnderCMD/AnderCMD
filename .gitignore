@@ -1,1 +1,4 @@
 .DS_Store
+
+# graphify: el grafo no se versiona aquí; vive en la rama `graphify`
+graphify-out/
